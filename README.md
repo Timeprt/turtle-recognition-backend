@@ -1,0 +1,1 @@
+sam2.1_hiera_base_plus.pt can be downloaded at https://pan.baidu.com/s/1jpMHzodxMXswMg7SKAGyrQ?pwd=jsjs 
